@@ -66,7 +66,7 @@ Built and used daily across **Claude Code**, **Codex**, **Antigravity**, and **T
 
 ## Related case study
 
-See [mk-finans-case-study](https://github.com/abdulsamet-yilmaz/mk-finans-case-study) for the real-world architecture where this workflow was built and pressure-tested.
+See [mk-finance-case-study](https://github.com/abdulsamet-yilmaz/mk-finance-case-study) for the real-world architecture where this workflow was built and pressure-tested.
 
 ## License
 
